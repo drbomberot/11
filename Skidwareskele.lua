@@ -34,7 +34,7 @@ local Skeleton = {
 	Player = nil;
 	Visible = false;
 	Lines = {};
-	Color = Color3.fromRGB(0,255,0);
+	Color = Color3.fromRGB(255,255,255);
 	Alpha = 1;
 	Thickness = 1;
 	DoSubsteps = true;
@@ -303,7 +303,7 @@ if false then
 
 	while true do
 		for _, skeleton in next, Skeletons do
-			skeleton:SetColor(Color3.fromRGB(skeleton.Player.TeamColor == LocalPlayer.TeamColor and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 0, 0)));
+			skeleton:SetColor(Color3.fromRGB(skeleton.Player.TeamColor == LocalPlayer.TeamColor and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(255, 255, 255)));
 			skeleton:SetThickness(4);
 		end
 
